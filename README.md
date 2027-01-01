@@ -1,6 +1,6 @@
 # devpro474-maker.github.io
 
-Public static developer website for Work Hours & Pay and future Android app privacy/support pages.
+Public static developer website for Work Hours & Pay, TermTidy and Photo Toolkit Android privacy/support pages.
 
 ## Website
 After GitHub Pages is enabled from **Settings → Pages → Deploy from branch → main → /(root)**:
@@ -8,12 +8,15 @@ After GitHub Pages is enabled from **Settings → Pages → Deploy from branch �
 - Work Hours & Pay: https://devpro474-maker.github.io/work-hours-pay/
 - Privacy: https://devpro474-maker.github.io/work-hours-pay/privacy-policy/
 - Support: https://devpro474-maker.github.io/work-hours-pay/support/
+- Photo Toolkit app: https://devpro474-maker.github.io/photo-toolkit/
+- Photo Toolkit privacy: https://devpro474-maker.github.io/photo-toolkit/privacy-policy/
+- Photo Toolkit support: https://devpro474-maker.github.io/photo-toolkit/support/
 
 ## Important
 - The Android app source remains private in a **different** repository; this public site contains no APKs, credentials or signing keys.
 - Privacy text is a DEVELOPMENT disclosure, to be finalized against real Google Play developer name, a verified privacy/support contact, release-SDK behavior and Data safety before publication.
 - Support currently uses the public GitHub Issues system; never post sensitive records.
-- No app-ads.txt exists. Put only the owner's real AdMob-authorized seller line(s) at the website ROOT after AdMob registration and test Google crawler verification.
+- Root `app-ads.txt` now exists with a Google seller line. Verify that its publisher ID is the account's AdMob-authorized seller ID and that Google AdMob has verified this site; repository presence is not proof of crawler verification.
 - This repository stores static HTML/CSS only; it is not app hosting or an Android application backend.
 
 ## TermTidy
